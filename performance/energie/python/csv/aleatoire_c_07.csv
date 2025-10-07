@@ -1,0 +1,604 @@
+____________________________________________________________________
+			P o w e r T O P
+
+____________________________________________________________________
+ *  *  *   System Information   *  *  *
+
+PowerTOP Version;v2.11-1-g7ef7f79 ran at Sat Mar 25 03:54:37 2023
+
+Kernel Version;Linux version 5.15.0-67-generic
+System Name;Dell Inc.0WR4GH
+CPU Information;8 Intel(R) Core(TM) i5-10310U CPU @ 1.70GHz
+OS Information;Ubuntu 20.04.5 LTS
+
+Target: 1 units/s;System:  163.8 wakeup/s;CPU:  3.6% usage;GPU: 0 ops/s;GFX: 0 wakeups/s;VFS: 0 ops/s;
+
+____________________________________________________________________
+ *  *  *   Top 10 Power Consumers   *  *  *
+
+Usage;Events/s;Category;Description;PW Estimate
+  0,1%; 58,3;Timer;tick_sched_timer;  228 mW  
+  0,0%; 13,4;kWork;psi_avgs_work; 52.3 mW  
+  1,0%;  9,9;Process;[PID 6528] /snap/discord/150/usr/share/discord/Discord --type=renderer --disable-seccomp-filter-sandbox --no-sandbox --autoplay; 48.1 mW  
+  0,0%; 10,5;Process;[PID 14] [rcu_sched]; 41.0 mW  
+  0,0%;  7,0;kWork;blk_mq_run_work_fn; 27.3 mW  
+  0,0%;  4,6;kWork;engine_retire; 18.0 mW  
+  0,0%;  4,5;Interrupt;[153] nvme0q5; 17.7 mW  
+  0,0%;  4,1;Interrupt;[0] HI_SOFTIRQ; 16.3 mW  
+  0,0%;  3,3;kWork;pm_runtime_work; 12.9 mW  
+  0,1%;  2,6;Interrupt;[9] acpi; 10.8 mW  
+
+____________________________________________________________________
+ *  *  *   Processor Idle State Report   *  *  *
+
+Package;0
+C2 (pc2); 24,2%
+C3 (pc3);  1,7%
+C6 (pc6);  0,1%
+C7 (pc7);  0,0%
+C8 (pc8); 67,6%
+C9 (pc9);  0,0%
+C10 (pc10);  0,0%
+;
+;
+;
+
+;Core 0
+C3 (cc3);  0,1%
+C6 (cc6);  0,2%
+C7 (cc7); 96,8%
+;Core 1
+C3 (cc3);  0,0%
+C6 (cc6);  0,0%
+C7 (cc7); 97,7%
+;Core 2
+C3 (cc3);  0,0%
+C6 (cc6);  0,0%
+C7 (cc7); 97,8%
+;Core 3
+C3 (cc3);  0,1%
+C6 (cc6);  0,1%
+C7 (cc7); 98,0%
+;GPU 808464430
+Powered On;  0,8%
+RC6; 99,2%
+RC6p;  0,0%
+RC6pp;  0,0%
+
+CPU;0;CPU;4
+C0 active;  0,4%;  0,6%;
+POLL;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+C1;  0,1%;   0,6 ms;  0,1%;   0,0 ms
+;
+C3;  0,0%;   0,2 ms;  0,1%;   0,5 ms
+C6;  0,1%;   0,4 ms;  0,3%;   0,6 ms
+C7s;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+C8;  1,7%;   2,5 ms;  6,3%;   2,5 ms
+C9;  0,0%;   0,0 ms;  0,1%;   1,1 ms
+;
+C10; 97,5%;  66,3 ms; 91,8%;  37,5 ms
+C1E;  0,1%;   1,7 ms;  0,1%;   0,4 ms
+CPU;1;CPU;5
+C0 active;  0,7%;  0,0%;
+POLL;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+C1;  0,1%;   0,5 ms;  0,0%;   0,0 ms
+;
+C3;  0,0%;   0,2 ms;  0,0%;   0,0 ms
+C6;  0,0%;   0,2 ms;  0,0%;   0,2 ms
+C7s;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+C8;  1,4%;   2,5 ms;  1,0%;   3,4 ms
+C9;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+;
+C10; 97,0%;  49,8 ms; 98,9%; 183,3 ms
+C1E;  0,4%;   1,6 ms;  0,0%;   0,0 ms
+CPU;2;CPU;6
+C0 active;  0,2%;  0,2%;
+POLL;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+C1;  0,2%;   0,1 ms;  0,0%;   0,0 ms
+;
+C3;  0,0%;   0,4 ms;  0,0%;   0,1 ms
+C6;  0,0%;   0,1 ms;  0,0%;   0,6 ms
+C7s;  0,0%;   0,0 ms;  0,0%;   0,8 ms
+C8;  2,0%;   2,8 ms;  2,4%;   2,4 ms
+C9;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+;
+C10; 97,5%;  45,8 ms; 96,6%;  41,8 ms
+C1E;  0,0%;   0,1 ms;  0,6%;   0,5 ms
+CPU;3;CPU;7
+C0 active;  0,5%;  0,1%;
+POLL;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+C1;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+;
+C3;  0,1%;   0,3 ms;  0,0%;   0,2 ms
+C6;  0,1%;   0,5 ms;  0,0%;   0,4 ms
+C7s;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+C8;  3,8%;   2,9 ms;  2,2%;   3,4 ms
+C9;  0,0%;   0,0 ms;  0,0%;   0,0 ms
+;
+C10; 95,3%;  41,1 ms; 97,5%;  69,7 ms
+C1E;  0,1%;   0,5 ms;  0,0%;   0,1 ms
+;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+;;;;
+
+____________________________________________________________________
+ *  *  *   Processor Frequency Report   *  *  *
+
+Package;0
+Idle;
+;
+;
+;
+
+;Core 0
+Idle;
+;Core 1
+Idle;
+;Core 2
+Idle;
+;Core 3
+Idle;
+;
+;
+;
+
+CPU 0;CPU 4
+Average;1,5 GHz;  1116 MHz
+Idle;
+CPU 1;CPU 5
+Average;  1416 MHz;  1273 MHz
+Idle;
+CPU 2;CPU 6
+Average;  1364 MHz;  1100 MHz
+Idle;
+CPU 3;CPU 7
+Average;  1500 MHz;  1122 MHz
+Idle;
+;
+;;
+;;
+;;
+;;
+;;
+;;
+;;
+
+____________________________________________________________________
+ *  *  *   Overview of Software Power Consumers   *  *  *
+
+Usage;Wakeups/s;GPU ops/s;Disk IO/s;GFX Wakeups/s;Category;Description;PW Estimate
+  0,8 ms/s; 58,3;;;;Timer;tick_sched_timer;  228 mW  
+ 97,0 us/s; 13,4;;;;kWork;psi_avgs_work; 52.3 mW  
+  9,5 ms/s;  9,9;;;;Process;[PID 6528] /snap/discord/150/usr/share/discord/Discord --type=renderer --disable-seccomp-filter-sandbox --no-sandbox --autoplay; 48.1 mW  
+161,4 us/s; 10,5;;;;Process;[PID 14] [rcu_sched]; 41.0 mW  
+ 49,2 us/s;  7,0;;;;kWork;blk_mq_run_work_fn; 27.3 mW  
+ 51,7 us/s;  4,6;;;;kWork;engine_retire; 18.0 mW  
+209,1 us/s;  4,5;;;;Interrupt;[153] nvme0q5; 17.7 mW  
+317,9 us/s;  4,1;;;;Interrupt;[0] HI_SOFTIRQ; 16.3 mW  
+  5,9 us/s;  3,3;;;;kWork;pm_runtime_work; 12.9 mW  
+691,4 us/s;  2,6;;;;Interrupt;[9] acpi; 10.8 mW  
+  5,1 ms/s;  1,4;;;;Process;[PID 1329] /usr/bin/gnome-shell ; 10.5 mW  
+  9,7 us/s;  2,5;;;;kWork;kfree_rcu_work; 9.74 mW  
+ 96,7 us/s;  2,4;;;;Interrupt;[169] i915; 9.44 mW  
+  4,8 us/s;  2,3;;;;kWork;kfree_rcu_monitor; 8.96 mW  
+ 31,9 us/s;  2,2;;;;Timer;watchdog_timer_fn; 8.60 mW  
+  8,7 us/s;  2,1;;;;Timer;intel_uncore_fw_release_timer; 8.18 mW  
+  1,1 ms/s;  1,7;;;;Process;[PID 23521] /usr/libexec/gnome-terminal-server ; 7.70 mW  
+635,8 us/s;  1,7;;;;Process;[PID 24456] powertop --time=10 --csv=aleatoire_c_07.csv ; 7.25 mW  
+ 49,3 us/s;  1,8;;;;kWork;__intel_wakeref_put_work; 7.06 mW  
+ 24,0 us/s;  1,8;;;;Process;[PID 67] [kcompactd0]; 7.03 mW  
+ 23,9 us/s;  1,6;;;;kWork;intel_display_power_put_async_w; 6.25 mW  
+ 20,7 us/s;  1,6;;;;Process;[PID 412] [irq/159-iwlwifi]; 6.25 mW  
+ 57,6 us/s;  1,5;;;;kWork;handle_update; 5.90 mW  
+  0,0 us/s;  1,5;;;;kWork;intel_atomic_commit_work; 5.84 mW  
+ 20,7 us/s;  1,4;;;;kWork;intel_atomic_cleanup_work; 5.47 mW  
+  4,6 ms/s; 0,10;;;;Process;[PID 6344] /snap/discord/150/usr/share/discord/Discord --use-tray-icon --no-sandbox --disable-seccomp-filter-sandbox ; 5.04 mW  
+ 40,3 us/s;  1,0;;;;kWork;pci_pme_list_scan; 3.93 mW  
+ 32,5 us/s;  1,0;;;;Process;[PID 1176] /usr/libexec/gvfs-afc-volume-monitor ; 3.93 mW  
+  2,2 ms/s;  0,4;;;;Process;[PID 1113] /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -background none -noreset -keeptty -verbose ; 3.80 mW  
+ 37,6 us/s;  0,9;;;;kWork;ext4_end_io_rsv_work; 3.54 mW  
+  2,3 us/s;  0,9;;;;kWork;intel_atomic_helper_free_state_; 3.51 mW  
+110,0 us/s;  0,8;;;;Interrupt;[3] net_rx(softirq); 3.22 mW  
+120,7 us/s;  0,7;;;;kWork;__i915_gem_free_work; 2.85 mW  
+ 10,1 us/s;  0,7;;;;Process;[PID 413] [irq/160-iwlwifi]; 2.74 mW  
+  1,6 us/s;  0,7;;;;kWork;hub_event; 2.73 mW  
+ 42,4 us/s;  0,6;;;;Process;[PID 768] /usr/lib/accountsservice/accounts-daemon ; 2.38 mW  
+  4,6 us/s;  0,6;;;;kWork;blk_mq_requeue_work; 2.34 mW  
+238,5 us/s;  0,5;;;;kWork;e1000_watchdog_task; 2.19 mW  
+  1,2 ms/s; 0,20;;;;Process;[PID 300] /lib/systemd/systemd-journald ; 2.01 mW  
+ 18,9 us/s;  0,5;;;;Process;[PID 1739] /usr/libexec/fwupd/fwupd ; 1.97 mW  
+ 13,0 us/s;  0,5;;;;Interrupt;[6] tasklet(softirq); 1.96 mW  
+  9,9 us/s;  0,5;;;;kWork;vmstat_shepherd; 1.96 mW  
+  3,4 us/s;  0,5;;;;Timer;sched_rt_period_timer; 1.95 mW  
+103,0 us/s;  0,4;;;;Interrupt;[130] xhci_hcd; 1.66 mW  
+ 97,7 us/s;  0,4;;;;Process;[PID 1587] /snap/snap-store/638/usr/bin/snap-store --gapplication-service ; 1.65 mW  
+ 43,9 us/s;  0,4;;;;kWork;flush_memcg_stats_dwork; 1.60 mW  
+  1,5 ms/s;;;;;Process;[PID 1099] /usr/bin/pulseaudio --daemonize=no --log-target=journal ; 1.51 mW  
+325,9 us/s; 0,30;;;;Process;[PID 23920] [kworker/1:2]; 1.49 mW  
+290,8 us/s; 0,30;;;;Process;[PID 6486] /snap/discord/150/usr/share/discord/Discord --type=utility --utility-sub-type=network.mojom.NetworkService --field-t; 1.46 mW  
+ 62,2 us/s; 0,30;;;;Process;[PID 1007] /usr/sbin/thermald --systemd --dbus-enable --adaptive ; 1.23 mW  
+ 49,9 us/s; 0,30;;;;kWork;delayed_fput; 1.22 mW  
+ 22,7 us/s; 0,30;;;;Process;[PID 857] /usr/sbin/NetworkManager --no-daemon ; 1.19 mW  
+ 22,5 us/s; 0,30;;;;Process;[PID 1737] /usr/libexec/fwupd/fwupd ; 1.19 mW  
+ 21,0 us/s; 0,30;;;;Process;[PID 3152] update-notifier ; 1.19 mW  
+ 20,6 us/s; 0,30;;;;Process;[PID 1722] /usr/libexec/xdg-desktop-portal ; 1.19 mW  
+  0,0 us/s; 0,30;;;;kWork;iwl_mvm_tcm_work; 1.17 mW  
+106,1 us/s; 0,20;;;;Process;[PID 18883] /snap/discord/150/usr/share/discord/Discord --type=utility --utility-sub-type=network.mojom.NetworkService --field-;  885 uW  
+104,9 us/s; 0,20;;;;Process;[PID 775] /usr/sbin/NetworkManager --no-daemon ;  884 uW  
+ 48,3 us/s; 0,20;;;;Process;[PID 257] [jbd2/nvme0n1p7-];  827 uW  
+ 44,1 us/s; 0,20;;;;Process;[PID 23588] [kworker/2:1];  823 uW  
+  0,8 ms/s;;;;;Interrupt;[7] sched(softirq);  807 uW  
+  6,8 us/s; 0,20;;;;Process;[PID 1115] /usr/libexec/rtkit-daemon ;  785 uW  
+  4,0 us/s; 0,20;;;;Process;[PID 415] [irq/162-iwlwifi];  783 uW  
+  0,4 us/s; 0,20;;;;kWork;wb_update_bandwidth_workfn;  779 uW  
+681,5 us/s;;;;;Process;[PID 984] /usr/lib/upower/upowerd ;  682 uW  
+112,2 us/s; 0,10;;;;Process;[PID 780] /usr/sbin/irqbalance --foreground ;  502 uW  
+454,4 us/s;;;;;Process;[PID 23320] [kworker/u16:0];  454 uW  
+ 19,0 us/s; 0,10;;;;Process;[PID 833] /usr/sbin/rsyslogd -n -iNONE ;  408 uW  
+ 14,7 us/s; 0,10;;;;Process;[PID 14773] /usr/bin/nautilus --gapplication-service ;  404 uW  
+ 13,5 us/s; 0,10;;;;Process;[PID 24412] ThreadPoolForeg;  403 uW  
+ 12,8 us/s; 0,10;;;;Process;[PID 6518] /snap/discord/150/usr/share/discord/Discord --type=gpu-process --field-trial-handle=8488940770782509272,599488619778;  402 uW  
+ 10,5 us/s; 0,10;;;;Process;[PID 24411] ThreadPoolForeg;  400 uW  
+394,3 us/s;;;;;Process;[PID 1071] /usr/sbin/kerneloops --test ;  394 uW  
+  4,9 us/s; 0,10;;;;Process;[PID 6566] /snap/discord/150/usr/share/discord/Discord --type=utility --utility-sub-type=audio.mojom.AudioService --field-trial;  394 uW  
+  4,7 us/s; 0,10;;;;Process;[PID 17959] /snap/discord/150/usr/share/discord/Discord --type=utility --utility-sub-type=network.mojom.NetworkService --field-;  394 uW  
+  4,7 us/s; 0,10;;;;Process;[PID 809] /sbin/wpa_supplicant -u -s -O /run/wpa_supplicant ;  394 uW  
+  3,9 us/s; 0,10;;;;Process;[PID 24461] [kthreadd];  393 uW  
+  3,6 us/s; 0,10;;;;Process;[PID 6520] /snap/discord/150/usr/share/discord/Discord --type=gpu-process --field-trial-handle=8488940770782509272,599488619778;  393 uW  
+  2,6 us/s; 0,10;;;;Process;[PID 1275] /usr/bin/ssh-agent /usr/bin/im-launch env GNOME_SHELL_SESSION_MODE=ubuntu /usr/bin/gnome-session --systemd --session;  392 uW  
+  2,1 us/s; 0,10;;;;kWork;free_work;  391 uW  
+  1,5 us/s; 0,10;;;;kWork;iwl_pcie_rx_allocator_work;  391 uW  
+  1,0 us/s; 0,10;;;;kWork;blk_mq_timeout_work;  390 uW  
+  0,8 us/s; 0,10;;;;Process;[PID 13] [ksoftirqd/0];  390 uW  
+  0,7 us/s; 0,10;;;;kWork;drm_mode_rmfb_work_fn;  390 uW  
+  0,4 us/s; 0,10;;;;Interrupt;[162] iwlwifi:queue_3;  390 uW  
+  0,0 us/s; 0,10;;;;kWork;wb_workfn;  389 uW  
+375,4 us/s;;;;;Process;[PID 1073] /usr/sbin/kerneloops ;  375 uW  
+300,2 us/s;;;;;Interrupt;[9] RCU(softirq);  300 uW  
+290,7 us/s;;;;;Timer;hrtimer_wakeup;  291 uW  
+288,9 us/s;;;;;Timer;delayed_work_timer_fn;  289 uW  
+206,8 us/s;;;;;Interrupt;[1] timer(softirq);  207 uW  
+178,1 us/s;;;;;Timer;process_timeout;  178 uW  
+143,9 us/s;;;;;Process;[PID 6440] /snap/discord/150/usr/share/discord/Discord --use-tray-icon --no-sandbox --disable-seccomp-filter-sandbox ;  144 uW  
+118,4 us/s;;;;;Process;[PID 22874] [kworker/u17:2];  118 uW  
+116,4 us/s;;;;;Process;[PID 63] [kauditd];  116 uW  
+106,1 us/s;;;;;Process;[PID 23124] [kworker/4:1];  106 uW  
+ 69,1 us/s;;;;;Process;[PID 24320] [kworker/3:2];    0 mW  
+ 60,7 us/s;;;;;Process;[PID 774] /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only ;    0 mW  
+ 48,9 us/s;;;;;Process;[PID 23613] [kworker/7:3];    0 mW  
+ 42,0 us/s;;;;;Process;[PID 224] [kworker/4:1H];    0 mW  
+
+
+The system baseline power is estimated at:  675 m W;
+____________________________________________________________________
+ *  *  *   Device Power Report   *  *  *
+
+Usage;Device Name;PW Estimate
+  3,6%;CPU misc;  359 mW   
+  3,6%;CPU core;  159 mW   
+  3,6%;DRAM;  157 mW   
+ 80,0%;USB device: xHCI Host Controller;    0 mW   
+ 76,5%;USB device: Integrated_Webcam_HD (CN00XMGG8LG000C4DKEBA03);    0 mW   
+ 30,7%;Display backlight;    0 mW   
+100,0%;Radio device: dell-laptop;           
+100,0%;Radio device: iwlwifi;           
+100,0%;Radio device: dell-laptop;           
+100,0%;PCI Device: Intel Corporation Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor Thermal Subsystem;           
+100,0%;PCI Device: Intel Corporation Wireless-AC 9462;           
+100,0%;PCI Device: Intel Corporation UHD Graphics;           
+100,0%;PCI Device: Intel Corporation Device 9b61;           
+100,0%;PCI Device: Intel Corporation Comet Lake Thermal Subsytem;           
+100,0%;PCI Device: Intel Corporation Device 02b4;           
+100,0%;PCI Device: SK hynix BC501 NVMe Solid State Drive 512GB;           
+100,0%;PCI Device: Intel Corporation Device 02e3;           
+100,0%;PCI Device: Intel Corporation Ethernet Connection (10) I219-LM;           
+ 84,9%;PCI Device: Intel Corporation Device 02ed;           
+  3,9 pkts/s;Network interface: wlo1 (iwlwifi);           
+  0,0%;PCI Device: Intel Corporation JHL7540 Thunderbolt 3 Bridge [Titan Ridge 2C 2018];           
+  0,0%;PCI Device: NVIDIA Corporation GP108GLM [Quadro P520];           
+  0,0%;PCI Device: Intel Corporation JHL7540 Thunderbolt 3 Bridge [Titan Ridge 2C 2018];           
+  0,0 pkts/s;Network interface: eno2 (e1000e);           
+  0,0%;Radio device: btusb;           
+  0,0%;Audio codec hwC0D0: Realtek;           
+  0,0%;Audio codec hwC0D2: Intel;           
+  0,0%;USB device: xHCI Host Controller;           
+  0,0%;USB device: 58200 (Broadcom Corp);           
+  0,0%;USB device: xHCI Host Controller;           
+  0,0%;PCI Device: Intel Corporation Serial IO I2C Host Controller;           
+  0,0%;USB device: usb-device-8087-0026;           
+  0,0%;PCI Device: Intel Corporation Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model;           
+  0,0%;PCI Device: Intel Corporation Comet Lake Serial IO I2C Host Controller;           
+  0,0%;PCI Device: Intel Corporation Device 0284;           
+  0,0%;PCI Device: Intel Corporation JHL7540 Thunderbolt 3 Bridge [Titan Ridge 2C 2018];           
+  0,0%;PCI Device: Intel Corporation JHL7540 Thunderbolt 3 USB Controller [Titan Ridge 2C 2018];           
+  0,0%;PCI Device: Intel Corporation Comet Lake Management Engine Interface;           
+  0,0%;PCI Device: Realtek Semiconductor Co., Ltd. RTS525A PCI Express Card Reader;           
+  0,0%;PCI Device: Intel Corporation Comet Lake SPI (flash) Controller;           
+  0,0%;PCI Device: Intel Corporation JHL7540 Thunderbolt 3 Bridge [Titan Ridge 2C 2018];           
+  0,0%;PCI Device: Intel Corporation Device 02c5;           
+  0,0%;PCI Device: Intel Corporation Device 02c8;           
+  0,0%;PCI Device: Intel Corporation Device 02b0;           
+  0,0%;runtime-PNP0C0A:00;           
+  0,0%;PCI Device: Intel Corporation Device 02ef;           
+  0,0%;PCI Device: Intel Corporation Device 02bc;           
+  0,0%;PCI Device: Intel Corporation JHL7540 Thunderbolt 3 NHI [Titan Ridge 2C 2018];           
+  0,0%;PCI Device: Intel Corporation Device 02a3;           
+  0,0%;runtime-i2c_designware.1;           
+  0,0%;runtime-PNP0C14:00;           
+  0,0%;runtime-alarmtimer.0.auto;           
+  0,0%;runtime-reg-dummy;           
+  0,0%;runtime-rtsx_pci_sdmmc.0;           
+  0,0%;runtime-iTCO_wdt;           
+  0,0%;runtime-microcode;           
+  0,0%;runtime-PNP0C09:00;           
+  0,0%;USB device: xHCI Host Controller;           
+  0,0%;runtime-PNP0C14:09;           
+  0,0%;runtime-kgdboc;           
+  0,0%;runtime-ACPI0003:00;           
+  0,0%;runtime-INT33A1:00;           
+  0,0%;runtime-PNP0C14:07;           
+  0,0%;runtime-dcdbas;           
+  0,0%;runtime-INT34BB:00;           
+  0,0%;runtime-INT3403:03;           
+  0,0%;runtime-eisa.0;           
+  0,0%;runtime-PNP0C14:05;           
+  0,0%;runtime-PNP0C0D:00;           
+  0,0%;runtime-PNP0C0C:00;           
+  0,0%;I2C Device (0-0036): dummy;           
+  0,0%;I2C Adapter (i2c-3): Synopsys DesignWare I2C adapter;           
+  0,0%;runtime-idma64.1;           
+  0,0%;runtime-ACPI000C:00;           
+  0,0%;runtime-rtc-efi.0;           
+  0,0%;runtime-i2c_designware.2;           
+  0,0%;runtime-PNP0C14:01;           
+  0,0%;runtime-INT33D5:00;           
+  0,0%;runtime-i2c_designware.0;           
+  0,0%;runtime-PNP0C14:08;           
+  0,0%;runtime-coretemp.0;           
+  0,0%;runtime-regulatory.0;           
+  0,0%;I2C Adapter (i2c-7): i915 gmbus dpd;           
+  0,0%;runtime-PNP0C0E:00;           
+  0,0%;runtime-MSFT0101:00;           
+  0,0%;runtime-PNP0C14:03;           
+  0,0%;runtime-USBC000:00;           
+  0,0%;runtime-INT3403:01;           
+  0,0%;runtime-Fixed MDIO bus.0;           
+  0,0%;runtime-intel_rapl_msr.0;           
+  0,0%;runtime-dell-smbios.0;           
+  0,0%;I2C Adapter (i2c-5): i915 gmbus dpc;           
+  0,0%;runtime-PNP0C14:06;           
+  0,0%;runtime-snd-soc-dummy;           
+  0,0%;runtime-SMO8810:00;           
+  0,0%;runtime-PNP0103:00;           
+  0,0%;runtime-dell_smm_hwmon;           
+  0,0%;runtime-INT3403:02;           
+  0,0%;runtime-efivars.0;           
+  0,0%;runtime-serial8250;           
+  0,0%;runtime-PNP0C14:04;           
+  0,0%;runtime-i8042;           
+  0,0%;runtime-INT3403:00;           
+  0,0%;runtime-INT3400:00;           
+  0,0%;runtime-PNP0C14:02;           
+  0,0%;runtime-pcspkr;           
+  0,0%;runtime-idma64.0;           
+  0,0%;runtime-dell-laptop;           
+  0,0%;PCI Device: Intel Corporation Device 02b8;           
+  0,0%;I2C Device (i2c-DELL09A2:00): DELL09A2:00;           
+  0,0%;I2C Adapter (i2c-10): AUX C/DDI C/PHY C;           
+  0,0%;I2C Device (0-0050): ee1004;           
+  0,0%;I2C Adapter (i2c-1): Synopsys DesignWare I2C adapter;           
+  0,0%;I2C Adapter (i2c-8): AUX A/DDI A/PHY A;           
+  0,0%;I2C Device (0-0037): dummy;           
+  0,0%;I2C Adapter (i2c-6): i915 gmbus misc;           
+  0,0%;I2C Adapter (i2c-4): i915 gmbus dpb;           
+  0,0%;I2C Adapter (i2c-2): Synopsys DesignWare I2C adapter;           
+  0,0%;I2C Adapter (i2c-0): SMBus I801 adapter at efa0;           
+  0,0%;I2C Adapter (i2c-9): AUX B/DDI B/PHY B;           
+____________________________________________________________________
+ *  *  *   Process Device Activity   *  *  *
+
+Process;Device
+systemd;/dev/autofs
+;/dev/dri/card0
+;/dev/input/event1
+;/dev/input/event10
+;/dev/input/event11
+;/dev/input/event12
+;/dev/input/event13
+;/dev/input/event14
+;/dev/input/event2
+;/dev/input/event3
+;/dev/input/event4
+;/dev/input/event5
+;/dev/input/event6
+;/dev/input/event7
+;/dev/input/event8
+;/dev/input/event9
+;/dev/kmsg
+;/dev/rfkill
+systemd-journal;/dev/kmsg
+;/dev/kmsg
+acpid;/dev/input/event0
+;/dev/input/event1
+;/dev/input/event12
+;/dev/input/event13
+;/dev/input/event14
+;/dev/input/event15
+;/dev/input/event16
+;/dev/input/event17
+;/dev/input/event18
+;/dev/input/event19
+;/dev/input/event2
+;/dev/input/event20
+;/dev/input/event3
+;/dev/input/event5
+;/dev/input/event8
+;/dev/input/event9
+bluetoothd;/dev/rfkill
+systemd-logind;/dev/dri/card0
+;/dev/input/event0
+;/dev/input/event1
+;/dev/input/event1
+;/dev/input/event10
+;/dev/input/event11
+;/dev/input/event12
+;/dev/input/event13
+;/dev/input/event14
+;/dev/input/event2
+;/dev/input/event2
+;/dev/input/event3
+;/dev/input/event3
+;/dev/input/event4
+;/dev/input/event5
+;/dev/input/event6
+;/dev/input/event7
+;/dev/input/event8
+;/dev/input/event8
+;/dev/input/event9
+;/dev/input/event9
+wpa_supplicant;/dev/rfkill
+;/dev/rfkill
+upowerd;/dev/input/event0
+pulseaudio;/dev/snd/controlC0
+;/dev/snd/controlC0
+;/dev/snd/controlC0
+Xorg;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+;/dev/input/event1
+;/dev/input/event10
+;/dev/input/event11
+;/dev/input/event12
+;/dev/input/event13
+;/dev/input/event14
+;/dev/input/event2
+;/dev/input/event3
+;/dev/input/event4
+;/dev/input/event5
+;/dev/input/event6
+;/dev/input/event7
+;/dev/input/event8
+;/dev/input/event9
+gvfsd-fuse;/dev/fuse
+gnome-shell;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+gsd-rfkill;/dev/rfkill
+;/dev/rfkill
+xdg-document-po;/dev/fuse
+Discord;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/card0
+;/dev/dri/renderD128
+
+____________________________________________________________________
+ *  *  *   AHCI ALPM Residency Statistics - Not supported on this macine   *  *  *
+
+____________________________________________________________________
+ *  *  *   Untunable Software Issues   *  *  *
+
+Description
+I2C Device i2c-DELL09A2:00 has no runtime power management
+I2C Adapter i2c-10 has no runtime power management
+I2C Device 0-0050 has no runtime power management
+I2C Adapter i2c-8 has no runtime power management
+I2C Device 0-0037 has no runtime power management
+I2C Adapter i2c-9 has no runtime power management
+I2C Device 0-0036 has no runtime power management
+____________________________________________________________________
+ *  *  *   Optimal Tuned Software Settings   *  *  *
+
+Description
+VM writeback timeout
+Enable Audio codec power management
+Bluetooth device interface status
+NMI watchdog should be turned off
+Autosuspend for unknown USB device 1-10 (8087:0026)
+Autosuspend for USB device xHCI Host Controller [usb1]
+Autosuspend for USB device xHCI Host Controller [usb4]
+Autosuspend for USB device 58200 [Broadcom Corp]
+Runtime PM for I2C Adapter i2c-6 (i915 gmbus misc)
+Autosuspend for USB device xHCI Host Controller [usb2]
+Autosuspend for USB device Integrated_Webcam_HD [CN00XMGG8LG000C4DKEBA03]
+Runtime PM for I2C Adapter i2c-3 (Synopsys DesignWare I2C adapter)
+Runtime PM for I2C Adapter i2c-1 (Synopsys DesignWare I2C adapter)
+Runtime PM for I2C Adapter i2c-4 (i915 gmbus dpb)
+Runtime PM for I2C Adapter i2c-2 (Synopsys DesignWare I2C adapter)
+Runtime PM for I2C Adapter i2c-0 (SMBus I801 adapter at efa0)
+Autosuspend for USB device xHCI Host Controller [usb3]
+Runtime PM for I2C Adapter i2c-7 (i915 gmbus dpd)
+Runtime PM for I2C Adapter i2c-5 (i915 gmbus dpc)
+Runtime PM for PCI Device Intel Corporation Device 0284
+Runtime PM for PCI Device Intel Corporation JHL7540 Thunderbolt 3 Bridge [Titan Ridge 2C 2018]
+Runtime PM for PCI Device Intel Corporation JHL7540 Thunderbolt 3 USB Controller [Titan Ridge 2C 2018]
+Runtime PM for PCI Device Intel Corporation Wireless-AC 9462
+Runtime PM for PCI Device Intel Corporation Xeon E3-1200 v5/E3-1500 v5/6th Gen Core Processor Thermal Subsystem
+Runtime PM for PCI Device Realtek Semiconductor Co., Ltd. RTS525A PCI Express Card Reader
+Runtime PM for PCI Device Intel Corporation Device 02b0
+Runtime PM for PCI Device Intel Corporation Device 02c5
+Runtime PM for PCI Device Intel Corporation Device 02c8
+Runtime PM for PCI Device Intel Corporation Device 9b61
+Runtime PM for PCI Device Intel Corporation Device 02b4
+Runtime PM for PCI Device Intel Corporation Serial IO I2C Host Controller
+Runtime PM for PCI Device NVIDIA Corporation GP108GLM [Quadro P520]
+Runtime PM for PCI Device Intel Corporation Ethernet Connection (10) I219-LM
+Runtime PM for PCI Device Intel Corporation JHL7540 Thunderbolt 3 Bridge [Titan Ridge 2C 2018]
+Runtime PM for PCI Device Intel Corporation Xeon E3-1200 v5/v6 / E3-1500 v5 / 6th/7th/8th Gen Core Processor Gaussian Mixture Model
+Runtime PM for PCI Device Intel Corporation Device 02b8
+Runtime PM for PCI Device Intel Corporation JHL7540 Thunderbolt 3 Bridge [Titan Ridge 2C 2018]
+Runtime PM for PCI Device Intel Corporation Device 02ef
+Runtime PM for PCI Device Intel Corporation Device 02bc
+Runtime PM for PCI Device Intel Corporation JHL7540 Thunderbolt 3 NHI [Titan Ridge 2C 2018]
+Runtime PM for PCI Device SK hynix BC501 NVMe Solid State Drive 512GB
+Runtime PM for PCI Device Intel Corporation Comet Lake Thermal Subsytem
+Runtime PM for PCI Device Intel Corporation UHD Graphics
+Runtime PM for PCI Device Intel Corporation Device 02ed
+Runtime PM for PCI Device Intel Corporation Device 02a3
+Runtime PM for PCI Device Intel Corporation JHL7540 Thunderbolt 3 Bridge [Titan Ridge 2C 2018]
+Runtime PM for PCI Device Intel Corporation Comet Lake SPI (flash) Controller
+Runtime PM for PCI Device Intel Corporation Comet Lake Management Engine Interface
+Runtime PM for PCI Device Intel Corporation Comet Lake Serial IO I2C Host Controller
+Runtime PM for PCI Device Intel Corporation Device 02e3
+
+____________________________________________________________________
+ *  *  *   Wake status of the devices   *  *  *
+
+Description;Script
+Wake-on-lan status for device wlo1;echo 'enabled' > '/sys/class/net/wlo1/device/power/wakeup';
+Wake status for USB device usb3;echo 'enabled' > '/sys/bus/usb/devices/usb3/power/wakeup';
+Wake status for USB device usb1;echo 'enabled' > '/sys/bus/usb/devices/usb1/power/wakeup';
+Wake status for USB device 1-10;echo 'enabled' > '/sys/bus/usb/devices/1-10/power/wakeup';
+Wake status for USB device usb4;echo 'enabled' > '/sys/bus/usb/devices/usb4/power/wakeup';
+Wake status for USB device 1-8;echo 'enabled' > '/sys/bus/usb/devices/1-8/power/wakeup';
+Wake status for USB device usb2;echo 'enabled' > '/sys/bus/usb/devices/usb2/power/wakeup';
